@@ -32,7 +32,7 @@
 # Apply keyword status effect IDs
 |Effect Name |Internal ID |Effect Power | Extra arguments |
 |:-:|:-:|:-:|:-:|
-|EMP/Energize|1| 1
+|Energize/EMP|1| Any
 |Shield/Contain|2| Any
 |Hypershield/Hypercontain|3|Any
 |Cauterize/Rad|4|Any
