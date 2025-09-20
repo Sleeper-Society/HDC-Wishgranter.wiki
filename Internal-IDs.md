@@ -19,7 +19,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Artillery|type 4|variant 4
 |Gain Status on Deploy|type 7|status ID and power
 |Strike indicator|type 8| variant 5
-|Apply Status to nit in front|type 11|status ID and power
+|Apply Status to unit in front|type 11|status ID and power
 |Scatter|type 12|999999 power
 |Self-destruct|type 14|999999 power
 |Depletable|type 18|Any power
