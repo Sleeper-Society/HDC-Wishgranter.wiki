@@ -1,13 +1,4 @@
-# Status Effect IDs [OUTDATED, these appear to be inconsistent between keywords]
-
-|Effect Name |Internal ID |Effect Power |
-|:-:|:-:|:-:|
-|EMP/Energize|1| 1
-|Shield/Contain|2| Any
-|Hypershield/Hypercontain|3|Any
-|Overdrive/Cascade|11|Any
-|Effect Power|99|Any
-|Entangled|101|1
+NOTE! Status effect IDs appear to depend on what keyword is using them. Different effects have different numbers for the effects.
 
 # Keyword IDs
 |Effect Name |Internal ID |Arguments | Notes|
@@ -22,6 +13,7 @@
 |Depletable|type 18|any power
 |Pierce| type 26| |
 |Retaliate|type 29|variant 1|
+|When hit with damage: Gain Status|type 33|status ID and power
 |On Reinforce Timer: Gain Status|type 34|status ID and power
 |Gain Status |type 35 |status ID and power
 |Add effect power|type 49|any power| only seen on tech in base game, not yet tested on ships
