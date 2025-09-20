@@ -16,6 +16,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |When hit with damage: Gain Status|type 33|status ID and power
 |On Reinforce Timer: Gain Status|type 34|status ID and power
 |Gain Status |type 35 |status ID and power
+|Stealth |type 44|any power
 |Add effect power|type 49|any power| only seen on tech in base game, not yet tested on ships
 |Mercenary | type 57 |variant 1 
 |[Unknown] | type 63 | force_anim|Likely used for animations? Does not display on card.
