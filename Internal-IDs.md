@@ -1,4 +1,4 @@
-NOTE! Status effect IDs appear to depend on what keyword is using them. Different effects have different numbers for the effects.
+NOTE! Status effect IDs appear to depend on what keyword is using them. Different ones have different numbers for the effect used.
 
 # Keyword IDs
 |Effect Name |Internal ID |Arguments | Notes|
