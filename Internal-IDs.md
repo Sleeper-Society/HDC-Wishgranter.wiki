@@ -4,24 +4,43 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Effect Name |Internal ID |Arguments | Notes|
 |:-:|:-:|:-:|:-:|
 |Apply Status|type 1|status ID and power
+|[Unknown]|type 2|variant 0.5|found on EM Dreadnought
+|Rush|type 2|variant 1, power 1
+|Boss/Elite indicator|type 2|variant 8, power ???| power ranges from 0.5 to 2, don't know what the difference is
+|Deal xPower damage from Crit effects|type 2|variant 9, any power
+|Erratic|type 2|variant 10, any power
+|Retreat|type 2|variant 12| as seen on enemy units, don't know if friendly retreat functions differently
+|Drop SRM equal to damage dealt xPower|type 2| variant 14, any power|found on GP Negotiator along with a mysterious type 100 variant 6 power -3 effect
+|Gain Damage when repaired at Max Hp|type 2| variant 16, any power(?)
+|[Unknown]|type 2|variant 17| found on Strike Fighters
+|When no allies remain, gain effect power|type 2| variant 18, any power(?)
+|Nova|type 2|variant 20, any power
 |When hit with damage, Apply Status/On death, Apply Status|type 3| status ID and power| Seemingly inconsistent, sometimes seems to apply status power on hit, sometimes equal to damage taken on hit
 |Artillery|type 4|variant 4
 |Gain Status on Deploy|type 7|status ID and power
-|Apply Status to nit in front|type 11| status ID and power
+|Strike indicator|type 8| variant 5
+|Apply Status to nit in front|type 11|status ID and power
 |Scatter|type 12|999999 power
 |Self-destruct|type 14|999999 power
 |Depletable|type 18|Any power
 |Add Damage|type 22|Any power
+|Count Timer up|type 24|Any power
 |Pierce| type 26| |
+|Increase Max Timer|type 27|Any power
 |Retaliate|type 29|variant 1|
+|EM Adaptation(?)|type 31|variant 1, any power| found on Lane-Guard Terminator, which has no EM adaptation
 |When hit with damage: Gain Status|type 33|status ID and power
 |On Reinforce Timer: Gain Status|type 34|status ID and power
 |Gain Status |type 35 |status ID and power
+|On Death: Apply Status to Elite Ally|type 39|variant 4, status ID and power| found on Lane-Guard Scanner, which uses Status 12.1 to apply Precision Targeting
 |Stealth |type 44|Any power
 |Add effect power|type 49|Any power| only seen on tech in base game, not yet tested on ships
 |Mercenary | type 57 |variant 1 
+|Unload|type 58|Any power
 |[Unknown] | type 63 | force_anim|Likely used for animations? Does not display on card.
 |Apply random Status|type 79|any power|Used by Hazardous Goods
+|[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
+|Dormant|type 100|variant 25, any power
 
 # Apply keyword status effect IDs
 |Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
@@ -41,12 +60,17 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Armor Reinforce/Armor Strip|13|Any
 |Security/Boarders|14|Any
 |Optimize/Hack|15|Any
-|Stealth|100|Any
-|Entangled|101|1
-|Fast Deploy/Depletable(?)|102|?|102 and 1000 appear together on Bulk Launch Prep, needs testing to determine which is which
+|Add Stealth|100|Any
+|Add Entangled|101|1
+|Add Fast Deploy/Depletable(?)|102|?|102 and 1000 appear together on Bulk Launch Prep, needs testing to determine which is which
 |Add Point defense|103|Any (including negative values)
 |Add Pierce|104|1
 |Add Scrambled|105|1
 |Add Salvo(?)|106|Any|Appears only on Barrage Rig, which also has a mysterious type 60 effect
+|Add Multistrike|107|Any
+|Add Mass Produced|108|1
+|Add Integration|109|Any|effect power other than 1 still shows no number, but it will apply the extra integration
 |Engineer Class V42 random Status|110|1(?)
-|Fast Deploy/Depletable(?)|1000|?|102 and 1000 appear together on Bulk Launch Prep, needs testing to determine which is which
+|Add Fast Deploy/Depletable(?)|1000|?|102 and 1000 appear together on Bulk Launch Prep, needs testing to determine which is which
+|Add Rapid|1001|1
+
