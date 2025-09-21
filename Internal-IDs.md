@@ -16,7 +16,11 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |When no allies remain, gain effect power|type 2| variant 18, any power(?)
 |Nova|type 2|variant 20, any power
 |When hit with damage, Apply Status/On death, Apply Status|type 3| status ID and power| Seemingly inconsistent, sometimes seems to apply status power on hit, sometimes equal to damage taken on hit
+|Low Range|type 4|variant 1
+|Range Limit 1|type 4|variant 2
+|Range Limit 2|type 4|variant 3
 |Artillery|type 4|variant 4
+|Target suffers Damage|type 5|Any power
 |Gain Status on Deploy|type 7|status ID and power
 |Strike indicator|type 8| variant 5
 |Apply Status to unit in front|type 11|status ID and power
@@ -33,6 +37,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |On Reinforce Timer: Gain Status|type 34|status ID and power
 |Gain Status |type 35 |status ID and power
 |On Death: Apply Status to Elite Ally|type 39|variant 4, status ID and power| found on Lane-Guard Scanner, which uses Status 12.1 to apply Precision Targeting
+|Remove|type 42
 |Stealth |type 44|Any power
 |Add effect power|type 49|Any power| only seen on tech in base game, not yet tested on ships
 |Mercenary | type 57 |variant 1 
