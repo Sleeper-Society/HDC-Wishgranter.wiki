@@ -21,7 +21,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Range Limit 2|type 4|variant 3
 |Artillery|type 4|variant 4
 |Target suffers Damage|type 5|Any power
-|Gain Status on Deploy|type 7|status ID and power
+|Gain Status on Spawn|type 7|status ID and power
 |Strike indicator|type 8| variant 5
 |Apply Status to unit in front|type 11|status ID and power
 |Scatter|type 12|999999 power
@@ -38,6 +38,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Gain Status |type 35 |status ID and power
 |On Death: Apply Status to Elite Ally|type 39|variant 4, status ID and power| found on Lane-Guard Scanner, which uses Status 12.1 to apply Precision Targeting
 |Remove|type 42
+|On deploy: Gain Status|type 43|status ID and power
 |Stealth |type 44|Any power
 |Add effect power|type 49|Any power| only seen on tech in base game, not yet tested on ships
 |Mercenary | type 57 |variant 1 
@@ -88,4 +89,17 @@ There are only a few examples of these effects in the code. Unfortunately, other
 |Shield/Contain|2.1| Any| found on containment decoy
 |AM Ammo/AM Seed|6|Any
 |Precision Targeting/Target Lock|12|Any
+|Optimize/Hack|15|Any
+
+# 'Gain Status on spawn' keyword status effect IDs
+|Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
+|:-:|:-:|:-:|:-:|
+|Shield/Contain|2| Any
+|Hypershield/Hypercontain|3|Any
+|Defense Mines/Intercept Mines|5|Any
+|Fighter Escort/Fighter Strafe|7|Any|"effect_anim" with an animation defined in data.js and code0.js
+|Bomber Escort/Bomber Target|8|Any|"effect_anim" with an animation defined in data.js and code0.js
+|Repair Bots/Salvage Bots|9|Any
+|EM Flares/EM Chaff|10|Any
+|Security/Boarders|14|Any|GP Acquisitions has this at power 2, but does not seem to spawn with security
 |Optimize/Hack|15|Any
