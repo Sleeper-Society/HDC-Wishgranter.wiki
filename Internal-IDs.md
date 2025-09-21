@@ -42,7 +42,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
 |Dormant|type 100|variant 25, any power
 
-# Apply keyword status effect IDs
+# 'Apply' keyword status effect IDs
 |Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
 |:-:|:-:|:-:|:-:|
 |Energize/EMP|1| Any
@@ -74,3 +74,13 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Add Fast Deploy/Depletable(?)|1000|?|102 and 1000 appear together on Bulk Launch Prep, needs testing to determine which is which
 |Add Rapid|1001|1
 
+# 'When hit with Damage: Apply' keyword status effect IDs
+There are only a few examples of these effects in the code. Unfortunately, other status effects do not seem to work with this keyword out-of-the-box
+|Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
+|:-:|:-:|:-:|:-:|
+|Energize/EMP|1| Any
+|Shield/Contain|2| Any
+|Shield/Contain|2.1| Any| found on containment decoy
+|AM Ammo/AM Seed|6|Any
+|Precision Targeting/Target Lock|12|Any
+|Optimize/Hack|15|Any
