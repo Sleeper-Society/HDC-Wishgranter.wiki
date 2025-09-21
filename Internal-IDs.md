@@ -75,7 +75,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Add Rapid|1001|1
 
 # 'When hit with Damage: Apply' keyword status effect IDs
-There are only a few examples of these effects in the code. Unfortunately, other status effects do not seem to work with this keyword out-of-the-box
+There are only a few examples of these effects in the code. Unfortunately, other status effects do not seem to work with this keyword out-of-the-box (attempted with: Cascade, Boarders, Add Entangled, Add Scrambled)
 |Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
 |:-:|:-:|:-:|:-:|
 |Energize/EMP|1| Any
