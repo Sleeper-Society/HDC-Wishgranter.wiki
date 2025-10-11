@@ -47,6 +47,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Phase Change (?)|type 69|Variant|Variant 1 is CEO phase 2, Variant 2 is Franchise phase 2, Variant 3 is Resource Manager phase 2, Variant 4 is Shift Manager phase 2, Variant 5 is Consumer phase 2|
 |Apply random Status|type 79|Any power|Used by Hazardous Goods
 |[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
+|If Hacked: Attack Self|type 100|variant 21
 |Dormant|type 100|variant 25, any power
 
 # 'Apply' keyword status effect IDs
