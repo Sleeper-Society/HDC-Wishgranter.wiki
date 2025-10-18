@@ -37,6 +37,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |On Reinforce Timer: Gain Status|type 34|status ID and power
 |Gain Status |type 35 |status ID and power
 |On Death: Apply Status to Elite Ally|type 39|variant 4, status ID and power| found on Lane-Guard Scanner, which uses Status 12.1 to apply Precision Targeting
+|Create|type 41|variant 0.5, any power, card_id
 |Remove|type 42
 |On deploy: Gain Status|type 43|status ID and power
 |Stealth |type 44|Any power
