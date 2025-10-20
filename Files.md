@@ -34,7 +34,7 @@ Simple json table defining fundamental stats and keywords. New entries here will
 ## data.js
 Declares `gdjs.projectData`, defining most game assets. In particular, handles sprites, animations, mounting points for ships, and data cloud position. Demonstrated with Field Frigate, or `unit_lt_field_cutter`.
 
-- **Entry 1, initial import of all frames**
+### Entry 1, initial import of all frames
 
 <details>
 
@@ -46,7 +46,7 @@ Declares `gdjs.projectData`, defining most game assets. In particular, handles s
 ```
 </details>
 
-- **Entry 2, reimport to internal file: pixels/units/** (only for _0_0?)
+### Entry 2, reimport to internal file: pixels/units/ (only for _0_0?)
 
 <details>
 
@@ -55,7 +55,9 @@ Declares `gdjs.projectData`, defining most game assets. In particular, handles s
 ```
 </details>
 
-- **Entry 3, define animation** *very long* despite being only 4 frames (0-3), shown in order 0123130232101203 with point definitions and collision shapes for each. 
+### Entry 3, define animation 
+
+*very long* despite being only 4 frames (0-3), shown in order 0123130232101203 with point definitions and collision shapes for each. 
 
 <details>
 
@@ -376,7 +378,9 @@ Declares `gdjs.projectData`, defining most game assets. In particular, handles s
 
 </details>
 
-- **Entry 4, possibly data cloud?** doesn't define points or collision mask, "animation" of one nonlooping frame
+### Entry 4, possibly data cloud? 
+
+doesn't define points or collision mask, "animation" of one nonlooping frame
 
 <details>
 
@@ -399,7 +403,7 @@ Declares `gdjs.projectData`, defining most game assets. In particular, handles s
 
 </details>
 
-- **Entry 5, large pixels/ list, unsure why**
+### Entry 5, large pixels/ list, unsure why
 
 <details>
 
@@ -409,7 +413,7 @@ Declares `gdjs.projectData`, defining most game assets. In particular, handles s
 
 </details>
 
-- **Entry 6, final frame list, unsure why**
+### Entry 6, final frame list, unsure why
 
 <details>
 
