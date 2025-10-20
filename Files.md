@@ -46,7 +46,9 @@ Declares `gdjs.projectData`, defining most game assets. In particular, handles s
 ```
 </details>
 
-### Entry 2, reimport to internal file: pixels/units/ (only for _0_0?)
+### Entry 2, reimport to internal file 
+
+places sprite in pixels/units/ (only for _0_0?)
 
 <details>
 
