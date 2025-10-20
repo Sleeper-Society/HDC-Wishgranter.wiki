@@ -1,7 +1,7 @@
 # File names & Parameters
 
 ## cards.json
-Simple json table defining fundamental stats and keywords. New entries here will be functional but not appear in game unless forced or use correct sprites.
+Simple json table defining fundamental stats and keywords. New entries here will be functional but not appear in game unless forced, or use correct sprites without corresponding entries in data.js.
 ### Parameters
 *NOTE: most of these are not required! only include when relevant!*
 |Parameter|Entry|Result|
