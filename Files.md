@@ -380,7 +380,8 @@ places sprite in pixels/units/ (only for _0_0?)
 
 </details>
 
-### Entry 4, possibly data cloud? 
+### Entry 4, ui_unlock_icon list 
+possibly data cloud? not needed for most cards i think
 
 doesn't define points or collision mask, "animation" of one nonlooping frame
 
@@ -405,7 +406,8 @@ doesn't define points or collision mask, "animation" of one nonlooping frame
 
 </details>
 
-### Entry 5, large pixels/ list, unsure why
+### Entry 5, usedResources foldered
+referenced via pixels/units/, likely using internal file structure after import
 
 <details>
 
@@ -415,7 +417,8 @@ doesn't define points or collision mask, "animation" of one nonlooping frame
 
 </details>
 
-### Entry 6, final frame list, unsure why
+### Entry 6, usedResources unfoldered
+seems to list every entry in the app folder, not using internal file structure
 
 <details>
 
