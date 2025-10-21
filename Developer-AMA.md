@@ -5,4 +5,4 @@ Stefan (Sleeper Games) is currently busy with the release of HDC 1.0, but has of
 
 - How does the game organize statuses / keywords? may help with determining cards.json indexes
 - How are starting decks for commanders/megaships defined? unsure where to find that
-- How do you position the gun mounts for sprites? is there a tool or something? doing it by hand sucks
+- How do you position the gun mounts for sprites? is there a tool or something? doing it by hand sucks!
