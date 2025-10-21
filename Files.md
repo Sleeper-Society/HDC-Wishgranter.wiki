@@ -60,6 +60,7 @@ places sprite in pixels/units/ (only for _0_0?)
 ### Entry 3, define animation 
 
 *very long* despite being only 4 frames (0-3), shown in order 0123130232101203 with point definitions and collision shapes for each. 
+Be careful with the order of this one! Its position in the list determines its spot in the datacloud!
 
 <details>
 
