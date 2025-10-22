@@ -23,6 +23,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Target suffers Damage|type 5|Any power
 |Gain Status on Spawn|type 7|status ID and power
 |Strike indicator|type 8| variant 5
+|[Unknown]|type 8|variant 6|found on Evac Displacer along with a type 100 variant 13 power 2 effect
 |Apply Status to unit in front|type 11|status ID and power
 |Scatter|type 12|999999 power
 |Self-destruct|type 14|999999 power
@@ -36,6 +37,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |When hit with damage: Gain Status|type 33|status ID and power
 |On Reinforce Timer: Gain Status|type 34|status ID and power
 |Gain Status |type 35 |status ID and power
+|Rapid|type 38
 |On Death: Apply Status to Elite Ally|type 39|variant 4, status ID and power| found on Lane-Guard Scanner, which uses Status 12.1 to apply Precision Targeting
 |Create (unaffected by effect power?)|type 41|variant 0, any power, card_id
 |Create (affected by effect power?)|type 41|variant 0.5, any power, card_id
@@ -50,6 +52,7 @@ NOTE! Status effect IDs appear to depend on what keyword is using them. Differen
 |Phase Change (?)|type 69|Variant|Variant 1 is CEO phase 2, Variant 2 is Franchise phase 2, Variant 3 is Resource Manager phase 2, Variant 4 is Shift Manager phase 2, Variant 5 is Consumer phase 2|
 |Apply random Status|type 79|Any power|Used by Hazardous Goods
 |[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
+|[Unknown]|type 100|variant 13|found on Evac Displacer along with an unknown type 8 variant 6 effect
 |If Hacked: Attack Self|type 100|variant 21
 |Dormant|type 100|variant 25, any power
 
