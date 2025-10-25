@@ -28,7 +28,7 @@ Use "asar pack [subdirectory name] app.asar" to repack everything contained with
 
 # File Access (Linux)
 The Linux method is comparatively simple. This has been performed on Ubuntu 24.04.3, but should work on most systems. You will need the native Linux build in AppImage form (unavailable through Steam 
-at time of writing, but purchaseable through itch.io (here)[https://sleeper-games.itch.io/hyperspace-deck-command])
+at time of writing, but purchaseable through itch.io [here](https://sleeper-games.itch.io/hyperspace-deck-command))
 
 Open a terminal and enter the following command: [absolute path to AppImage] --appimage-extract. For example, `/home/user/Downloads/Hyperspace\ Deck\ Command/Hyperspace\ Deck\ Command.AppImage --appimage-extract`. This will appear to list a series of files in the appimage then exit without doing anything, but it has extracted the files elsewhere. Look for a new folder, `squashfs-root`, in your Home directory. The app.asar is inside the resources folder.
 
