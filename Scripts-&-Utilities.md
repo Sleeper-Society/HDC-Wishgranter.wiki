@@ -27,7 +27,7 @@ file.close()
 outputFile.close()
 ```
 
-## Manual Event Logging
+## Manual Event Logging (python)
 
 *By Hedera, original by Enchantingnova*
 
