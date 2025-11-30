@@ -26,6 +26,9 @@ This method unfortunately doesn't work for repacking app.asar, but since that is
 Ensure that you are still within the 'resources' directory and that everything you want to repack is in a subdirectory of 'resources'
 Use "asar pack [subdirectory name] app.asar" to repack everything contained within the subdirectory back into an asar file.
 
+
+**Note! to enable console output, uncomment line 46 of main.js:** "mainWindow.webContents.openDevTools()" **in the extracted app.asar.** 
+
 # File Access (Linux)
 The Linux method is comparatively simple. This has been performed on Ubuntu 24.04.3, but should work on most systems. You will need the native Linux build in AppImage form (unavailable through Steam 
 at time of writing, but purchaseable through itch.io [here](https://sleeper-games.itch.io/hyperspace-deck-command))
