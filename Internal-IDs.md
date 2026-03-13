@@ -54,6 +54,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |[Unknown] | type 63 | force_anim|Likely used for animations? Does not display on card.
 |Gain Effect Power on draw|type 65|variant 99
 |Phase Change (?)|type 69|Variant|Variant 1 is CEO phase 2, Variant 2 is Franchise phase 2, Variant 3 is Resource Manager phase 2, Variant 4 is Shift Manager phase 2, Variant 5 is Consumer phase 2|
+|Gain on discard|type 70|status, any power| status 107 is multistrike, while 107.1 is multi action, untested with others
 |Apply random Status|type 79|Any power|Used by Hazardous Goods
 |[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
 |Set max timer to X|type 100|variant 11, any power|Once used on ancient battleship, still works
