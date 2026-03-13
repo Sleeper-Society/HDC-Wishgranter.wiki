@@ -27,6 +27,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Apply Status to unit in front|type 11|status ID and power
 |Scatter|type 12|999999 power
 |Self-destruct|type 14|999999 power
+|Scrambled|type 16
 |Depletable|type 18|Any power
 |Add Damage|type 22|Any power
 |Count Timer up|type 24|Any power
@@ -51,9 +52,11 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Mercenary | type 57 |variant 1 
 |Unload|type 58|Any power
 |[Unknown] | type 63 | force_anim|Likely used for animations? Does not display on card.
+|Gain Effect Power on draw|type 65|variant 99
 |Phase Change (?)|type 69|Variant|Variant 1 is CEO phase 2, Variant 2 is Franchise phase 2, Variant 3 is Resource Manager phase 2, Variant 4 is Shift Manager phase 2, Variant 5 is Consumer phase 2|
 |Apply random Status|type 79|Any power|Used by Hazardous Goods
 |[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
+|Set max timer to X|type 100|variant 11, any power|Once used on ancient battleship, still works
 |[Unknown]|type 100|variant 13|found on Evac Displacer along with an unknown type 8 variant 6 effect
 |If Hacked: Attack Self|type 100|variant 21
 |Dormant|type 100|variant 25, any power
