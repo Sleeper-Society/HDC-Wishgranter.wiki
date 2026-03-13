@@ -88,6 +88,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Add Scrambled|105|1
 |Add Salvo(?)|106|Any|Appears only on Barrage Rig, which also has a mysterious type 60 effect
 |Add Multistrike|107|Any
+|Add Bonus Action|107.1|Any
 |Add Mass Produced|108|1
 |Add Integration|109|Any|effect power other than 1 still shows no number, but it will apply the extra integration
 |Engineer Class V42 random Status|110|1(?)
