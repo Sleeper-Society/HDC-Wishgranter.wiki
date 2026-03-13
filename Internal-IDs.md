@@ -42,6 +42,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |X strikes in hand gain fast deploy |type 37|variant 2, any power
 |Rapid|type 38
 |On Death: Apply Status to Elite Ally|type 39|variant 4, status ID and power| found on Lane-Guard Scanner, which uses Status 12.1 to apply Precision Targeting
+|apply X if target has EMP/flares|type 40|status, any power|untested with status other than 1 (EMP)
 |Create (unaffected by effect power?)|type 41|variant 0, any power, card_id
 |Create (affected by effect power?)|type 41|variant 0.5, any power, card_id
 |Create (second card?)|type 41.1|card_id| found on medium carrier, which uses it to create it's bomber card
@@ -56,6 +57,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Phase Change (?)|type 69|Variant|Variant 1 is CEO phase 2, Variant 2 is Franchise phase 2, Variant 3 is Resource Manager phase 2, Variant 4 is Shift Manager phase 2, Variant 5 is Consumer phase 2|
 |Gain on discard|type 70|status, any power| status 107 is multistrike, while 107.1 is multi action, untested with others
 |Gain Effect Power on discard|type 75|variant 2, any power
+|X Offense|type 79|status, any power|tested with status 1(EMP) and 2(Shield)
 |Apply random Status|type 79|Any power|Used by Hazardous Goods
 |[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
 |Set max timer to X|type 100|variant 11, any power|Once used on ancient battleship, still works
