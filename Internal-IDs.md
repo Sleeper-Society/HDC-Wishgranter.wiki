@@ -55,12 +55,15 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Gain Effect Power on draw|type 65|variant 99
 |Phase Change (?)|type 69|Variant|Variant 1 is CEO phase 2, Variant 2 is Franchise phase 2, Variant 3 is Resource Manager phase 2, Variant 4 is Shift Manager phase 2, Variant 5 is Consumer phase 2|
 |Gain on discard|type 70|status, any power| status 107 is multistrike, while 107.1 is multi action, untested with others
+|Gain Effect Power on discard|type 75|variant 2, any power
 |Apply random Status|type 79|Any power|Used by Hazardous Goods
 |[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
 |Set max timer to X|type 100|variant 11, any power|Once used on ancient battleship, still works
 |[Unknown]|type 100|variant 13|found on Evac Displacer along with an unknown type 8 variant 6 effect
 |If Hacked: Attack Self|type 100|variant 21
 |Dormant|type 100|variant 25, any power
+|Add Bot Efficiency|type 100|variant 34, any power
+|Commander designator (?)|type 101|cmd_id, cmd_comms, cmd_tier, cmd_ability|cmd_id and cmd_comms take the same sting of the internal commander name, cmd_tier seems to always be 2, cmd_ability is exclusive to flock nemesis and is equal to 1, though changing that number does not appear to do anything
 
 # 'Apply' keyword status effect IDs
 |Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
