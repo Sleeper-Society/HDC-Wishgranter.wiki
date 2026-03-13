@@ -382,7 +382,7 @@ Be careful with the order of this one! Its position in the list determines its s
 </details>
 
 ### Entry 4, ui_unlock_icon list 
-possibly data cloud? not needed for most cards i think
+likely some reference to field frigate's button on the main menu. referenced as LT Shield Auxiliary like it is there.
 
 doesn't define points or collision mask, "animation" of one nonlooping frame
 
