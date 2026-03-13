@@ -1,4 +1,4 @@
-NOTE! Status effect IDs appear to depend on what keyword is using them. Different ones have different numbers for the effect used.
+NOTE! This page is actively under construction: See new developments in [Developer Advice](https://github.com/Hederarch/HDC-Modloader/wiki/Developer-Advice#card-effects)
 
 # Keyword IDs
 |Effect Name |Internal ID |Arguments | Notes|
