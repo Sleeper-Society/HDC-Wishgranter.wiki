@@ -65,7 +65,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Apply random Status|type 79|Any power|Used by Hazardous Goods
 |[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
 |Set max timer to X|type 100|variant 11, any power|Once used on ancient battleship, still works
-|Evac|type 100|variant 13|Also uses effect power, but it doesn't seem to affect it in any way?
+|Evac|type 100|variant 13|Must have effect power to work, but effect power seems to not affect it in any way?
 |If Hacked: Attack Self|type 100|variant 21
 |Dormant|type 100|variant 25, any power
 |Add Bot Efficiency|type 100|variant 34, any power
