@@ -114,8 +114,12 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Add Mass Produced|108|1
 |Add Integration|109|Any|effect power other than 1 still shows no number, but it will apply the extra integration
 |Engineer Class V42 random Status|110|1(?)
+|When created: Gain 'Apply X?'|420|Any|'?' is a random effect that gets decided on creation
 |Add Fast Deploy/Depletable(?)|1000|?|102 and 1000 appear together on Bulk Launch Prep, needs testing to determine which is which
 |Add Rapid|1001|1
+
+# Baseline effects
+|
 
 # 'When hit with Damage: Apply' keyword status effect IDs
 There are only a few examples of these effects in the code. Unfortunately, other status effects do not seem to work with this keyword out-of-the-box (attempted with: Cascade, Boarders, Add Entangled, Add Scrambled)
