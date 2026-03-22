@@ -6,7 +6,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Apply Status |type 1 |status, power
 |[Unknown] |type 2 |variant 0.5 |found on EM Dreadnought
 |Rush |type 2 |variant 1, power 1
-|Boss/Elite indicator |type 2 |variant 8, power ???|Power ranges from 0.5 to 2, don't know what the difference is
+|Boss/Elite indicator |type 2 |variant 8, power |Power 1 - elite, Power 2 - heg swarm boss, Power 0.5 - true boss
 |Deal xPower damage from Crit effects |type 2 |variant 9, power
 |Erratic |type 2 |variant 10, power
 |Retreat |type 2 |variant 12 |As seen on enemy units, don't know if friendly retreat functions differently
