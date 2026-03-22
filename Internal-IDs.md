@@ -46,11 +46,14 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |All strikes in hand gain X AM ammo |type 37 |variant 1, power
 |X strikes in hand gain fast deploy |type 37 |variant 2, power
 |Rapid |type 38
-|On Death: Apply Status to Elite Ally |type 39 |variant 4, status, power| found on Lane-Guard Scanner, which uses Status 12.1 to apply Precision Targeting
-|On Death: |type 39 |variant |
-|On Death: |type 39 |variant |
-|On Death: |type 39 |variant |
-|On Death: Create |type 39 |variant |
+|On Death: Inflict X on attacker |type 39 |variant 1, status, power
+|On Death: All units on orbit suffer X |type 39 |variant 1.2, status, power
+|On Death: Inflict fighters buff as debuff on attacker |type 39 |variant 2
+|On Death: Transfer current AM buff to random ally |type 39 |variant 2.1
+|On Death: Create [card_id] |type 39 |variant 3, card_id, power
+|On Death: Apply X to all allies |type 39 |variant 4, status, power
+|On Death: Allies on orbit suffer X damage |type 39 |variant 5, power
+|On Death: Drop X SRM |type 39 |variant 6, power
 |Apply X if target has EMP/flares |type 40 |status, power |So far only works for status 1(EM)
 |Create (unaffected by effect power?) |type 41 |variant 0, card_id, power
 |Create (affected by effect power?) |type 41 |variant 0.5, card_id, power
@@ -59,7 +62,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |On deploy: Gain Status |type 43 |status, power
 |Stealth |type 44 |power
 |Add effect power |type 49 |power |Only seen on tech in base game, not yet tested on ships
-|Gain [Card] (permanently in the deck), remove |type 56 |variant 1 | "effect_card_list" is the list its referring to, "effect_card_text" is text displayed (aka [Card]), scales with effect power
+|Gain [Card] (permanently in the deck), remove |type 56 |variant 1, power, card_list, card_text | "effect_card_list" is the list its referring to, "effect_card_text" is text displayed (aka [Card])
 |Deploy cost |type 57 |variant 0, power
 |Mercenary |type 57 |variant 1, power
 |Unload |type 58 |power
