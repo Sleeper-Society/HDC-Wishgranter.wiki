@@ -27,7 +27,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Construct indicator (hidden)|type 8| variant 3
 |Cargo indicator|type 8| variant 4
 |Strike indicator|type 8| variant 5
-|Priority|type 8|variant 6|found on Evac Displacer along with a type 100 variant 13 power 2 effect
+|Priority|type 8|variant 6
 |Apply Status to unit in front|type 11|status ID and power
 |Scatter|type 12|999999 power
 |Self-destruct|type 14|999999 power
@@ -65,7 +65,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Apply random Status|type 79|Any power|Used by Hazardous Goods
 |[Unknown]|type 100|variant 6, power -3?|Used by GP Negotiator
 |Set max timer to X|type 100|variant 11, any power|Once used on ancient battleship, still works
-|[Unknown]|type 100|variant 13|found on Evac Displacer along with an unknown type 8 variant 6 effect
+|Evac|type 100|variant 13|Also uses effect power, but it doesn't seem to affect it in any way?
 |If Hacked: Attack Self|type 100|variant 21
 |Dormant|type 100|variant 25, any power
 |Add Bot Efficiency|type 100|variant 34, any power
