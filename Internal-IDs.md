@@ -15,7 +15,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |[Unknown] |type 2 |variant 17 |Found on Strike Fighters
 |When no allies remain, gain effect power |type 2 |variant 18, power(?)
 |Nova |type 2 |variant 20, power
-|When hit with damage, Apply Status|type 3 |status, power |variants 2 and 2.1 apply contain equal to damage taken, variant 2.1 applies to enemies in orbit, other variants scale with power (though variant 2 and 2.1 still need power 1) 
+|When hit with damage, Apply Status|type 3 |status, power |variants 2 and 2.1 apply contain equal to damage taken, variant 2.1 applies to enemies in orbit, other variants scale with power (though variant 2 and 2.1 still need power 1, despite not benefiting from higher power) 
 |Low Range |type 4 |variant 1
 |Range Limit 1 |type 4 |variant 2
 |Range Limit 2 |type 4 |variant 3
