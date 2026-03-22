@@ -40,6 +40,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Retaliate |type 29 |variant 1
 |EM Adaptation |type 31 |variant 1, power
 |Containment Immunity |type 31 |variant 2
+|Complex Operations |type 31 |variant 3
 |When hit with damage: Gain Status |type 33 |status, power
 |On Reinforce Timer: Gain Status |type 34 |status, power
 |Gain Status |type 35 |status, power
@@ -73,6 +74,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Gain Effect Power on discard |type 75 |variant 2, power
 |X Offense |type 78 |status, power |So far only works with status 1(EM) and 2(Shield)
 |Apply random Status |type 79 |power
+|Replicate a copy of this card in your discard pile |type 100 | variant 5
 |Upgrade slots |type 100 |variant 6, power |+-X dongle slots
 |Gains upgrade when added to deck |type 100 |variant 6.3, up_list |Needs a list to refer to (see Engineer Class V16). Seems to only trigger on reward locations.
 |Set max timer to X |type 100 |variant 11, power |Once used by Ancient Battleship, still works
