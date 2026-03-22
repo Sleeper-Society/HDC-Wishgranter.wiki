@@ -74,7 +74,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |X Offense |type 78 |status, power |So far only works with status 1(EM) and 2(Shield)
 |Apply random Status |type 79 |power
 |Upgrade slots |type 100 |variant 6, power |+-X dongle slots
-|Gains upgrade when added to deck |type 100 |variant 6.3, up_list |Needs a list to refer to (see Engineer Class V16)
+|Gains upgrade when added to deck |type 100 |variant 6.3, up_list |Needs a list to refer to (see Engineer Class V16). Seems to only trigger on reward locations.
 |Set max timer to X |type 100 |variant 11, power |Once used by Ancient Battleship, still works
 |Evac |type 100 |variant 13 |Must have effect power to work, but effect power seems to not affect it in any way?
 |Gains upgrade if not deployed during this encounter |type 100 |variant 19
