@@ -22,8 +22,12 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Artillery|type 4|variant 4
 |Target suffers Damage|type 5|Any power
 |Gain Status on Spawn|type 7|status ID and power
+|High Readiness|type 8| variant 1
+|Megaship indicator|type 8| variant 2
+|Construct indicator (hidden)|type 8| variant 3
+|Cargo indicator|type 8| variant 4
 |Strike indicator|type 8| variant 5
-|[Unknown]|type 8|variant 6|found on Evac Displacer along with a type 100 variant 13 power 2 effect
+|Priority|type 8|variant 6|found on Evac Displacer along with a type 100 variant 13 power 2 effect
 |Apply Status to unit in front|type 11|status ID and power
 |Scatter|type 12|999999 power
 |Self-destruct|type 14|999999 power
