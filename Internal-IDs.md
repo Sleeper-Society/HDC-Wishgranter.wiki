@@ -124,6 +124,11 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Add Fast Deploy/Depletable(?)|1000|?|102 and 1000 appear together on Bulk Launch Prep, needs testing to determine which is which
 |Add Rapid|1001|1
 
+# 'Gain Status' keyword status effect IDs
+|Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
+|:-:|:-:|:-:|:-:|
+|SRM |101 |Any
+
 # Baseline effects
 |
 
