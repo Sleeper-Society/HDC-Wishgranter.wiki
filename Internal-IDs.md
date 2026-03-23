@@ -1,7 +1,7 @@
 NOTE! This page is actively under construction: See new developments in [Developer Advice](https://github.com/Hederarch/HDC-Modloader/wiki/Developer-Advice#card-effects)
 
 # Keyword IDs
-|Effect Name |Internal ID |Arguments | Notes|
+|Effect Name |Internal ID |Arguments |Notes
 |:-:|:-:|:-:|:-:|
 |Apply Status |type 1 |status, power
 |[Unknown] |type 2 |variant 0.5 |found on EM Dreadnought
@@ -69,6 +69,9 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Unload |type 58 |power
 |[Unknown] |type 63 |force_anim |Likely used for animations? Does not display on card.
 |Gain Effect Power on draw |type 65 |variant 99
+|On kill: Apply X hull reinforce to self and allies on orbit |type 67 |variant 1, power
+|On kill: Apply X repair bots to megaship |type 67 |variant 2, power
+|On kill: Gain X |type 67 |variant 3, status, power |Does not seem to work with statuses that aren't defined with this keyword, but still shows up an empty "On kill:"
 |Phase Change (?) |type 69 |variant |Variant 1 is CEO phase 2, Variant 2 is Franchise phase 2, Variant 3 is Resource Manager phase 2, Variant 4 is Shift Manager phase 2, Variant 5 is Consumer phase 2
 |Gain on discard |type 70 |status, power |Status 107 is multistrike, while 107.1 is multi action, untested with others
 |Gain Effect Power on discard |type 75 |variant 2, power
@@ -89,12 +92,13 @@ NOTE! This page is actively under construction: See new developments in [Develop
 # 'Apply' keyword status effect IDs
 |Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
 |:-:|:-:|:-:|:-:|
-|Energize/EMP|1| Any
-|Shield/Contain|2| Any
-|Hypershield/Hypercontain|3|Any
-|Cauterize/Rad|4|Any
-|Defense Mines/Intercept Mines|5|Any
-|AM Ammo/AM Seed|6|Any
+|Damage |0.5 |Any
+|Energize/EMP |1 |Any
+|Shield/Contain |2 |Any
+|Hypershield/Hypercontain |3 |Any
+|Cauterize/Rad |4 |Any
+|Defense Mines/Intercept Mines |5 |Any
+|AM Ammo/AM Seed |6 |Any
 |Fighter Escort/Fighter Strafe|7|Any|"effect_anim" with an animation defined in data.js and code0.js
 |Bomber Escort/Bomber Target|8|Any|"effect_anim" with an animation defined in data.js and code0.js
 |Repair Bots/Salvage Bots|9|Any
