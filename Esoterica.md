@@ -8,4 +8,4 @@ NOTE! This page is actively under construction.
 ### 4. Order in which statuses trigger/decay on combat phase end:
 4.1 Debuffs: Fighters, Bombers, Cascade, Rad(+Condition Overload), Troop Combat, EMP, Chaff, Hack
 
-4.2 Buffs: Bomber escort, Repair bots, Flares, Optimize
+4.2 Buffs: Bomber escort, Repair bots, Hazard Clearing, Flares, Optimize
