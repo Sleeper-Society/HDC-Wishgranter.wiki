@@ -138,6 +138,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 # 'Gain Status' keyword status effect IDs
 |Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
 |:-:|:-:|:-:|:-:|
+|Effect Power |99 |Any
 |SRM |101 |Any
 
 # Baseline effects
