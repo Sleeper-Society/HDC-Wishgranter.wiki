@@ -67,7 +67,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |On deploy: Create [card] in your draw pile |type 41.5 |power 2, card_id
 |Remove|type 42
 |On deploy: Gain Status |type 43 |status, power
-|On deploy: Suffer |type 43.1 |status, power
+|On deploy: Suffer |type 43.1 |status, power |Only works with AM seed
 |Stealth |type 44 |power
 |Convert friendly X to Y |type 47 |status, status_target |Does not seem to work with statuses other than fighters to bombers
 |Add effect power |type 49 |power |Only seen on tech in base game, not yet tested on ships
