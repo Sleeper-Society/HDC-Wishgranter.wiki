@@ -87,7 +87,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Upgrade slots |type 100 |variant 6, power |+-X dongle slots
 |Gains upgrade when added to deck |type 100 |variant 6.3, up_list |Needs a list to refer to (see Engineer Class V16). Seems to only trigger on reward locations.
 |Set max timer to X |type 100 |variant 11, power |Once used by Ancient Battleship, still works
-|Gateway |type 100 |variant 12.1
+|Gateway |type 100 |variant 12.1 |Adds a portal graphic on top of the ship
 |Evac |type 100 |variant 13 |Must have effect power to work, but effect power seems to not affect it in any way?
 |Gains upgrade if not deployed during this encounter |type 100 |variant 19
 |If Hacked: Attack Self |type 100 |variant 21
