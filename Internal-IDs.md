@@ -91,6 +91,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Evac |type 100 |variant 13 |Must have effect power to work, but effect power seems to not affect it in any way?
 |Gains upgrade if not deployed during this encounter |type 100 |variant 19
 |If Hacked: Attack Self |type 100 |variant 21
+|Mass Produced |type 100 |variant 22
 |Time Dilation |type 100 |variant 24, power
 |Dormant |type 100 |variant 25, power
 |Add Shield AMP +X |type 100 |variant 26, power
