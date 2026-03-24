@@ -56,7 +56,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |On Death: Apply X to all allies |type 39 |variant 4, status, power
 |On Death: Allies on orbit suffer X damage |type 39 |variant 5, power
 |On Death: Drop X SRM |type 39 |variant 6, power
-|Apply X if target has EMP/flares |type 40 |status, power |So far only works for status 1(EM)
+|Apply X if target has Y |type 40 |status, power |Overload Frigate - status 1, Traffic Control HI - status 12.1
 |Create (unaffected by effect power?) |type 41 |variant 0, card_id, power
 |Create (affected by effect power?) |type 41 |variant 0.5, card_id, power
 |Create (second card?) |type 41.1 |card_id |Found on medium carrier, which uses it to create it's bomber card
