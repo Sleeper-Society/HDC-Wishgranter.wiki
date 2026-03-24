@@ -6,5 +6,6 @@ NOTE! This page is actively under construction.
 ### 2. Launch Guidance's (+Guided Attack) Rapid interacts weirdly with Complex Operations (So far tested on Megaship and Strikes)
 ### 3. If "Add AMP" is applied with the respective effect via the same card, the AMP gets applied first, buffing the effect application aterwards.
 ### 4. Order in which statuses trigger/decay on combat phase end:
--4.1 Debuffs: Fighters, Bombers, Cascade, Rad(+Condition Overload), Troop Combat, EMP, Chaff, Hack
--4.2 Buffs: Bomber escort, Repair bots, Flares, Optimize
+4.1 Debuffs: Fighters, Bombers, Cascade, Rad(+Condition Overload), Troop Combat, EMP, Chaff, Hack
+
+4.2 Buffs: Bomber escort, Repair bots, Flares, Optimize
