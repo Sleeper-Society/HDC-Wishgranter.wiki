@@ -61,7 +61,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Create (unaffected by effect power?) |type 41 |variant 0, card_id, power
 |Create (affected by effect power?) |type 41 |variant 0.5, card_id, power
 |Create (second card?) |type 41.1 |card_id |Found on medium carrier, which uses it to create it's bomber card
-|On deploy: Create [card] in your draw pile |type 41.5 |power, card_id
+|On deploy: Create [card] in your draw pile |type 41.5 |power 2, card_id
 |Remove|type 42
 |On deploy: Gain Status |type 43 |status, power
 |On deploy: Suffer |type 43.1 |status, power
