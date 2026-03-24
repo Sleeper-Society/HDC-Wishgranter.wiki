@@ -28,10 +28,11 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Cargo indicator |type 8 |variant 4
 |Strike indicator |type 8 |variant 5
 |Priority |type 8 |variant 6
-|Apply Status to unit in front |type 11 |status, power
+|Apply Status to [variant] |type 11 |variant, status, power |There are variants with decimals ranging from 1 to 7, document this later
 |Salvo / Scatter |type 12 |power |Power 1-999 - Salvo, Power 1000+ - Scatter (does not count down once it is scatter)
 |Take X damage / Self-destruct |type 14 |power |Power 0-999998 - Take X damage, Power 999999+ - Self-destruct. Description only shows up to "Take 999 damage". Power 0-1000 - "Self damage!" popup, Power 1001+ - "Selfdestruct!" popup
 |Scrambled |type 16
+|Drive Power |type 17 |power
 |Depletable |type 18 |power
 |Add Damage |type 22 |power
 |Count Timer up |type 24 |power
@@ -85,6 +86,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Evac |type 100 |variant 13 |Must have effect power to work, but effect power seems to not affect it in any way?
 |Gains upgrade if not deployed during this encounter |type 100 |variant 19
 |If Hacked: Attack Self |type 100 |variant 21
+|Time Dilation |type 100 |variant 24, power
 |Dormant |type 100 |variant 25, power
 |Add Bot Efficiency |type 100 |variant 34, power
 |Generator X |type 100 |variant 40, power
