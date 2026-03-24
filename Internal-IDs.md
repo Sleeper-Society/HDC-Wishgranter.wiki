@@ -62,6 +62,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Create (second card?) |type 41.1 |card_id |Found on medium carrier, which uses it to create it's bomber card
 |Remove|type 42
 |On deploy: Gain Status |type 43 |status, power
+|On deploy: Suffer |type 43.1 |status, power
 |Stealth |type 44 |power
 |Convert friendly X to Y |type 47 |status, status_target |Does not seem to work with statuses other than fighters to bombers
 |Add effect power |type 49 |power |Only seen on tech in base game, not yet tested on ships
@@ -79,6 +80,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Gain Effect Power on discard |type 75 |variant 2, power
 |X Offense |type 78 |status, power |So far only works with status 1(EM) and 2(Shield)
 |Apply random Status |type 79 |power
+|AM AMP +X |type 80 |status, power |Despite having a status argument, it only works with AM 
 |Replicate a copy of this card in your discard pile |type 100 | variant 5
 |Upgrade slots |type 100 |variant 6, power |+-X dongle slots
 |Gains upgrade when added to deck |type 100 |variant 6.3, up_list |Needs a list to refer to (see Engineer Class V16). Seems to only trigger on reward locations.
@@ -88,7 +90,11 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |If Hacked: Attack Self |type 100 |variant 21
 |Time Dilation |type 100 |variant 24, power
 |Dormant |type 100 |variant 25, power
+|Add Shield AMP +X |type 100 |variant 26, power
+|Add Controller X |type 100 |variant 33, power
 |Add Bot Efficiency |type 100 |variant 34, power
+|Add Optimize AMP +X |type 100 |variant 35, power
+|Add Decay AMP |type 100 |variant 38, power
 |Generator X |type 100 |variant 40, power
 |Commander designator (?) | type 101 | cmd_id, cmd_comms, cmd_tier, cmd_ability|cmd_id and cmd_comms take the same string of the internal commander name, cmd_tier seems to always be 2, cmd_ability is exclusive to flock nemesis and is equal to 1, though changing that number does not appear to do anything
 
