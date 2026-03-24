@@ -62,6 +62,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Remove|type 42
 |On deploy: Gain Status |type 43 |status, power
 |Stealth |type 44 |power
+|Convert friendly X to Y |type 47 |status, status_target |Does not seem to work with statuses other than fighters to bombers
 |Add effect power |type 49 |power |Only seen on tech in base game, not yet tested on ships
 |Gain [Card] (permanently in the deck), remove |type 56 |variant 1, power, card_list, card_text | "effect_card_list" is the list its referring to, "effect_card_text" is text displayed (aka [Card])
 |Deploy cost |type 57 |variant 0, power
