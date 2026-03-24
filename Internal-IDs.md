@@ -79,6 +79,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Phase Change (?) |type 69 |variant |Variant 1 is CEO phase 2, Variant 2 is Franchise phase 2, Variant 3 is Resource Manager phase 2, Variant 4 is Shift Manager phase 2, Variant 5 is Consumer phase 2
 |Gain on discard |type 70 |status, power |Status 107 is multistrike, while 107.1 is multi action, untested with others
 |Gain Effect Power on discard |type 75 |variant 2, power
+|[Unknown] |type 76 | |Found on 4 cards, each has bombers application and another effect, maybe some kind of technical/compatibility keyword?
 |X Offense |type 78 |status, power |So far only works with status 1(EM) and 2(Shield)
 |Apply random Status |type 79 |power
 |AM AMP +X |type 80 |status, power |Despite having a status argument, it only works with AM 
