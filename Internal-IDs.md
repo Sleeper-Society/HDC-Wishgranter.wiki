@@ -11,7 +11,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Erratic |type 2 |variant 10, power
 |Retreat |type 2 |variant 12 |As seen on enemy units, don't know if friendly retreat functions differently
 |Drop SRM equal to damage dealt xPower |type 2 |variant 14, power
-|Gain Damage when repaired at Max Hp |type 2 |variant 16, power(?)
+|When repaired at Max HP: Gain 1 damage |type 2 |variant 16, power(?) |Despite not scaling with effect power, needs power 1
 |[Unknown] |type 2 |variant 17 |Found on Strike Fighters
 |When no allies remain, gain effect power |type 2 |variant 18, power(?)
 |Nova |type 2 |variant 20, power
@@ -21,7 +21,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Range Limit 2 |type 4 |variant 3
 |Artillery |type 4 |variant 4
 |Target suffers Damage |type 5 |power
-|Gain Status on Spawn |type 7 |status, power
+|Gain X on Spawn |type 7 |status, power
 |High Readiness |type 8 |variant 1
 |Megaship indicator |type 8 |variant 2
 |Construct indicator (hidden) |type 8 |variant 3
@@ -46,9 +46,9 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |EM Adaptation |type 31 |variant 1, power
 |Containment Immunity |type 31 |variant 2
 |Complex Operations |type 31 |variant 3
-|When hit with damage: Gain Status |type 33 |status, power |Status 100 - "Create [card_id]", needs a card_id argument after power
-|On Reinforce Timer: Gain Status |type 34 |status, power
-|Gain Status |type 35 |status, power
+|When hit with damage: Gain X |type 33 |status, power |Status 100 - "Create [card_id]", needs a card_id argument after power
+|On Reinforce Timer: Gain X |type 34 |status, power
+|Gain X |type 35 |status, power
 |All strikes in hand gain X AM ammo |type 37 |variant 1, power
 |X strikes in hand gain fast deploy |type 37 |variant 2, power
 |Rapid |type 38
@@ -66,7 +66,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Create (second card?) |type 41.1 |card_id |Found on medium carrier, which uses it to create it's bomber card
 |On deploy: Create [card] in your draw pile |type 41.5 |power 2, card_id
 |Remove|type 42
-|On deploy: Gain Status |type 43 |status, power
+|On deploy: Gain X |type 43 |status, power
 |On deploy: Suffer |type 43.1 |status, power |Only works with AM seed
 |Stealth |type 44 |power
 |Convert friendly X to Y |type 47 |status, status_target |Does not seem to work with statuses other than fighters to bombers
@@ -77,6 +77,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Unload |type 58 |power
 |[Unknown] |type 63 |force_anim |Likely used for animations? Does not display on card.
 |Gain Effect Power on draw |type 65 |variant 99
+|When other card is played: Gain X |variant, status, power |Found on Anti-Light Charge Ray, surprisingly works with other effects (or at least EM)
 |On kill: Apply X hull reinforce to self and allies on orbit |type 67 |variant 1, power
 |On kill: Apply X repair bots to megaship |type 67 |variant 2, power
 |On kill: Gain X |type 67 |variant 3, status, power |Does not seem to work with statuses that aren't defined with this keyword, but still shows up an empty "On kill:"
