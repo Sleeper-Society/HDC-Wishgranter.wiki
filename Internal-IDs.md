@@ -46,7 +46,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |EM Adaptation |type 31 |variant 1, power
 |Containment Immunity |type 31 |variant 2
 |Complex Operations |type 31 |variant 3
-|When hit with damage: Gain Status |type 33 |status, power
+|When hit with damage: Gain Status |type 33 |status, power |Status 100 - "Create [card_id]", needs a card_id argument after power
 |On Reinforce Timer: Gain Status |type 34 |status, power
 |Gain Status |type 35 |status, power
 |All strikes in hand gain X AM ammo |type 37 |variant 1, power
