@@ -82,6 +82,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |All tech cards in hand gain fast deploy |type 59 |variant 1
 |All strikes in hand gain fast deploy |type 59 |variant 2
 |All containers in hand gain fast deploy |type 59 |variant 3
+|Convert [card_convert] to [card_text] with fast deploy |type 62 |card_convert, card_list, card_text
 |[Unknown] |type 63 |force_anim |Likely used for animations? Does not display on card.
 |Gain Effect Power on draw |type 65 |variant 99
 |When other card is played: Gain X |variant, status, power |Found on Anti-Light Charge Ray, surprisingly works with other effects (or at least EM)
