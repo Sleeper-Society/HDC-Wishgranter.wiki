@@ -94,7 +94,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |[Unknown] |type 76 | |Found on 4 cards, each has bombers application and another effect, maybe some kind of technical/compatibility keyword?
 |X Offense |type 78 |status, power |So far only works with status 1(EM) and 2(Shield)
 |Apply random Status |type 79 |power
-|AM AMP +X |type 80 |status, power |Despite having a status argument, it only works with AM 
+|AM AMP +X |type 80 |status 6, power |Despite having a status argument, it only works with AM 
 |Replicate a copy of this card in your discard pile |type 100 | variant 5
 |Upgrade slots |type 100 |variant 6, power |+-X dongle slots
 |Gains upgrade when added to deck |type 100 |variant 6.3, up_list |Needs a list to refer to (see Engineer Class V16). Seems to only trigger on reward locations.
