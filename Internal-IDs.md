@@ -40,8 +40,10 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Pierce |type 26
 |Increase Max Timer |type 27 |power
 |Retaliate |type 29 |variant 1
+|Assist |type 29 |variant 2
 |Counter Battery |type 29 |variant 3
 |Guided Attack |type 29 |variant 4
+|Trigger when hit with container |type 29 |variant 5
 |Avenging |type 29 |variant 6
 |EM Adaptation |type 31 |variant 1, power
 |Containment Immunity |type 31 |variant 2
