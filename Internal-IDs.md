@@ -50,7 +50,9 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |On Reinforce Timer: Gain X |type 34 |status, power
 |Gain X |type 35 |status, power
 |All strikes in hand gain X AM ammo |type 37 |variant 1, power
+|All strikes in hand gain X optimize |type 37 |variant 1.1, power
 |X strikes in hand gain fast deploy |type 37 |variant 2, power
+|All cards in hand gain X optimize |type 37 |variant 3, power
 |Rapid |type 38
 |On Death: Inflict X on attacker |type 39 |variant 1, status, power
 |On Death: All units on orbit suffer X |type 39 |variant 1.2, status, power
@@ -75,6 +77,9 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Deploy cost |type 57 |variant 0, power
 |Mercenary |type 57 |variant 1, power
 |Unload |type 58 |power
+|All tech cards in hand gain fast deploy |type 59 |variant 1
+|All strikes in hand gain fast deploy |type 59 |variant 2
+|All containers in hand gain fast deploy |type 59 |variant 3
 |[Unknown] |type 63 |force_anim |Likely used for animations? Does not display on card.
 |Gain Effect Power on draw |type 65 |variant 99
 |When other card is played: Gain X |variant, status, power |Found on Anti-Light Charge Ray, surprisingly works with other effects (or at least EM)
