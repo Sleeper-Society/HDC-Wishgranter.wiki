@@ -35,6 +35,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Scrambled |type 16
 |Drive Power |type 17 |power
 |Depletable |type 18 |power
+|Target all enemies|type 20|variant 1
 |Add Damage |type 22 |power
 |Count Timer up |type 24 |power
 |Pierce |type 26
