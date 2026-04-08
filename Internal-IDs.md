@@ -57,6 +57,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |X strikes in hand gain fast deploy |type 37 |variant 2, power
 |All cards in hand gain X optimize |type 37 |variant 3, power
 |Rapid |type 38
+|Fast Draw X |type 38.1 |power
 |On Death: Inflict X on attacker |type 39 |variant 1, status, power
 |On Death: All units on orbit suffer X |type 39 |variant 1.2, status, power
 |On Death: Inflict fighters buff as debuff on attacker |type 39 |variant 2
