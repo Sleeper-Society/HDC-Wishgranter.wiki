@@ -102,8 +102,8 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Upgrade slots |type 100 |variant 6, power |+-X dongle slots
 |Gains upgrade when added to deck |type 100 |variant 6.3, up_list |Needs a list to refer to (see Engineer Class V16). Seems to only trigger on reward locations.
 |Set max timer to X |type 100 |variant 11, power |Once used by Ancient Battleship, still works
-|Gateway (hidden) |type 100 |variant 12 |Adds a portal graphic behind the ship
-|Gateway |type 100 |variant 12.1, unit_id, power |Adds a portal graphic behind the ship, summons x[power] [card_id] units when reinforcement timer triggers.
+|Portal (hidden) |type 100 |variant 12 |Adds a portal graphic behind the ship
+|Gateway |type 100 |variant 12.1, unit_id, power |Adds a portal graphic behind the ship. Summons x[power] [card_id] units on reinforcements.
 |Evac |type 100 |variant 13 |Must have effect power to work, but effect power seems to not affect it in any way?
 |Launch Guidance + Rapid |type 100 |variant 14
 |Gains upgrade if not deployed during this encounter |type 100 |variant 19
