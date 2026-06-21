@@ -75,6 +75,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |On deploy: Gain X |type 43 |status, power
 |On deploy: Suffer |type 43.1 |status, power |Only works with AM seed
 |Stealth |type 44 |power
+|Front target only| type 45 |
 |Convert friendly X to Y |type 47 |status, status_target |Does not seem to work with statuses other than fighters to bombers
 |Add effect power |type 49 |power |Only seen on tech in base game, not yet tested on ships
 | Gain [Card] (permanently in the deck), remove **OR** Create |type 56 |variant 1 - gain, variant 2, 2.1, 3 - create. power, card_list, card_text | "effect_card_list" is the list its referring to, "effect_card_text" is text displayed (aka [Card])
