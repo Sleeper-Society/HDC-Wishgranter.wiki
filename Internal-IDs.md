@@ -85,7 +85,16 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |All tech cards in hand gain fast deploy |type 59 |variant 1
 |All strikes in hand gain fast deploy |type 59 |variant 2
 |All containers in hand gain fast deploy |type 59 |variant 3
-|Targeting restrictions|type 60|effect_variant, 1-9|1 - only targets cargo, 1.1 - targets units with friendly boarders/security, 2 - targets size 1 units, 3 - only targets megaship, 3.5 - can target megaship, 4 - only targets hand, 5 - unknown, seen on ab_crit_lure, 6 - only targets constructs, 8 - unknown, seen on ab_add_scatter, 9 - only targets cards with a damage component, 
+|Targeting restrictions|type 60|effect_variant 1|only targets cargo
+|Targeting restrictions|type 60|effect_variant 1.1|only targets units with friendly boarders/security
+|Targeting restrictions|type 60|effect_variant 2|only size 1 units
+|Targeting restrictions|type 60|effect_variant 3|only targets megaship
+|Targeting restrictions|type 60|effect_variant 3.5|can target megaship
+|Targeting restrictions|type 60|effect_variant 4|only targets cards in hand
+|Targeting restrictions|type 60|effect_variant 5|unknown, seen on ab_crit_lure. likely cannot target solar orbit or stationary enemies
+|Targeting restrictions|type 60|effect_variant 5|only targets constructs
+|Targeting restrictions|type 60|effect_variant 8|unknown, seen on ab_add_scatter
+|Targeting restrictions|type 60|effect_variant 9|only targets cards with a damage component
 |Convert [card_convert] to [card_text] with fast deploy |type 62 |card_convert, card_list, card_text
 |[Unknown] |type 63 |force_anim |Likely used for animations? Does not display on card.
 |Gain Effect Power on draw |type 65 |variant 99
