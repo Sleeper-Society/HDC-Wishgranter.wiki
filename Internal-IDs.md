@@ -29,7 +29,12 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Strike indicator |type 8 |variant 5
 |Priority |type 8 |variant 6
 |+X damage per target Y |type 9 |status, power |status 99 - "in orbit"
-|Apply Status to [variant] |type 11 |variant, status, power |There are variants with decimals ranging from 1 to 7, document this later
+|Apply Status in front |type 11 |variant 1, status, power | 2 is unused, presumably apply to behind. test this!
+|Apply Status to allies in orbit |type 11 |variant 3, status, power |
+|Apply Status to all allies |type 11 |variant 4, status, power |
+|Apply Status to all enemies |type 11 |variant 5, status, power |
+|Apply Status to orbit |type 11 |variant 6, status, power |
+|Apply Status to random ally |type 11 |variant 7, status, power |
 |Salvo / Scatter |type 12 |power |Power 1-999 - Salvo, Power 1000+ - Scatter (does not count down once it is scatter)
 |Take X damage / Self-destruct |type 14 |power |Power 0-999998 - Take X damage, Power 999999+ - Self-destruct. Description only shows up to "Take 999 damage". Power 0-1000 - "Self damage!" popup, Power 1001+ - "Selfdestruct!" popup
 |Scrambled |type 16
