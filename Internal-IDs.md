@@ -41,7 +41,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Drive Power |type 17 |power
 |Depletable |type 18 |power
 |Target all enemies|type 20|variant 1|
-|Push/Pull| type 21| variant 1, power 0|Tug cards have other variants: 3(rip), 2(crash), and 15(rapid), no idea what this means.
+|Push/Pull| type 21| variant 1, power|Effect power controls crash damage. Tug cards have other variants: 3(rip), 2(crash), and 15(rapid), no idea what this means.
 |Push up an orbit| type 21.1|
 |Add Damage |type 22 |power
 |Count Timer up |type 24 |power
