@@ -96,7 +96,24 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Targeting restrictions|type 60|effect_variant 8|unknown, seen on ab_add_scatter
 |Targeting restrictions|type 60|effect_variant 9|only targets cards with a damage component
 |Convert [card_convert] to [card_text] with fast deploy |type 62 |card_convert, card_list, card_text
-|[Unknown] |type 63 |force_anim |Likely used for animations? Does not display on card.
+|Special unit attack animation |type 63 |effect_force_anim 2 | Shoots large cannons (pl_con_multi doesn't though?)
+|Special unit attack animation |type 63 |effect_force_anim 4 | Shoots a heavy emp charge (seen on pl_lt_overload)
+|Special unit attack animation |type 63 |effect_force_anim 9 | Shoots a spinal railgun. Rotate towards target and fire from center.
+|Special unit attack animation |type 63 |effect_force_anim 22 | Shoots large cannons 
+|Special unit attack animation |type 63 |effect_force_anim 35 | Makes melee animations on target (hos_con_brawler)
+|Special unit attack animation |type 63 |effect_force_anim 36 | Makes units ram when attacking
+|Special unit attack animation |type 63 |effect_force_anim 44 | Shoots infrared lasers
+|Special unit attack animation |type 63 |effect_force_anim 64 | Shoots flak guns
+|Special unit attack animation |type 63 |effect_force_anim 66 | Shoots cargo missiles
+|Special unit attack animation |type 63 |effect_force_anim 70 | shoots macron beams (pl_lt_troopship)
+|Special unit attack animation |type 63 |effect_force_anim 76 | Shoots a lot of missiles (hos_tu_boss_phoenix)
+|Special unit attack animation |type 63 |effect_force_anim 77 | Shoots small cannons
+|Special unit attack animation |type 63 |effect_force_anim 96 | Shoots field knife attacks (shield)
+|Special unit attack animation |type 63 |effect_force_anim 97 | Shoots hypershield field knife attacks (pl_et_shield_contain)
+|Special unit attack animation |type 63 |effect_force_anim 98 | Shoots spinal laser (radiation). Rotate towards target and shoot from center.
+|Special unit attack animation |type 63 |effect_force_anim 99 | Shoots gravity waves (seen on Allure)
+|Special unit attack animation |type 63 |effect_force_anim 101 | Shoots spinal laser (hull strip). Rotate towards target and shoot from center.
+|Special unit attack animation |type 63 |effect_force_anim 102 | Shoots electrical arc to enemy. (pl_merc_arc_ship)
 |Gain Effect Power on draw |type 65 |variant 99
 |When other card is played: Gain X |variant, status, power |Found on Anti-Light Charge Ray, surprisingly works with other effects (or at least EM)
 |On kill: Apply X hull reinforce to self and allies on orbit |type 67 |variant 1, power
