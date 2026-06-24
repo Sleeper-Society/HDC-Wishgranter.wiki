@@ -157,7 +157,8 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Add Optimize AMP +X |type 100 |variant 35, power
 |Add Decay AMP |type 100 |variant 38, power
 |Generator X |type 100 |variant 40, power
-|Commander designator (?) | type 101 | cmd_id, cmd_comms, cmd_tier, cmd_ability|cmd_id and cmd_comms take the same string of the internal commander name, cmd_tier seems to always be 2, cmd_ability is exclusive to flock nemesis and is equal to 1, though changing that number does not appear to do anything
+|Commander designator (?) |type 101 | cmd_id, cmd_comms, cmd_tier, cmd_ability|cmd_id and cmd_comms take the same string of the internal commander name, cmd_tier seems to always be 2, cmd_ability is exclusive to flock nemesis and is equal to 1, though changing that number does not appear to do anything
+|Removed when drawn |type 666 |variant 6 |seen on unused complication "ab_curse_dead_draw"
 
 # 'Apply' keyword status effect IDs
 |Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
