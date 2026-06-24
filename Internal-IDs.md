@@ -30,6 +30,7 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Priority |type 8 |variant 6
 |+X damage per target Y |type 9 |status, power |status 99 - "in orbit"
 |Apply Status in front |type 11 |variant 1, status, power | 
+|Apply Status to unit 2 in front |type 11 |variant 2, status, power | unused, does not work, is compiled visually in the description
 |Apply Status to allies in orbit |type 11 |variant 3, status, power |
 |Apply Status to enemies in orbit |type 11 |variant 3.1, status, power | unused, found in code0
 |Apply Status to orbit section |type 11 |variant 3.5, status, power | unused, found in code0
