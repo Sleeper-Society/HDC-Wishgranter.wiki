@@ -158,7 +158,14 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Add Decay AMP |type 100 |variant 38, power
 |Generator X |type 100 |variant 40, power
 |Commander designator (?) |type 101 | cmd_id, cmd_comms, cmd_tier, cmd_ability|cmd_id and cmd_comms take the same string of the internal commander name, cmd_tier seems to always be 2, cmd_ability is exclusive to flock nemesis and is equal to 1, though changing that number does not appear to do anything
-|Removed when drawn |type 666 |variant 6 |seen on unused complication "ab_curse_dead_draw"
+|Unplayable + Complication |type 666 |variant 0.25, power(edge case) |Depletable 1 on Engine Degradation overrides the Unplayable; effect power 2 on Heavy Jamming
+|Remove + Complication |type 666 |variant 0.5
+|Fuel Leak* + Remove + Complication |type 666 |variant 1 |*Fuel Leak: Megaship suffers 1 cascade if you have 3 fuel leaks in your hand AT (in-game typo) turn end
+|Megaship suffers 1 cascade if any other card is played + Remove + Complication |type 666 |variant 2
+|Megaship suffers 2 damage and EMP unless this card is played + Remove + Hand EM + Complication |type 666 |variant 3
+|On discard: Megaship suffers X damage + Remove + Complication |type 666 |variant 4, power
+|Complication + Remove |type 666 |variant 5
+|Removed when drawn + Complication |type 666 |variant 6 |seen on unused complication "ab_curse_dead_draw"
 
 # 'Apply' keyword status effect IDs
 |Effect Name |Internal ID |Effect Power | Extra arguments/Notes |
