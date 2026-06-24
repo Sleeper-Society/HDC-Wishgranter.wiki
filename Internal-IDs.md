@@ -29,12 +29,16 @@ NOTE! This page is actively under construction: See new developments in [Develop
 |Strike indicator |type 8 |variant 5
 |Priority |type 8 |variant 6
 |+X damage per target Y |type 9 |status, power |status 99 - "in orbit"
-|Apply Status in front |type 11 |variant 1, status, power | 2 is unused, presumably apply to behind. test this!
+|Apply Status in front |type 11 |variant 1, status, power | 
 |Apply Status to allies in orbit |type 11 |variant 3, status, power |
+|Apply Status to enemies in orbit |type 11 |variant 3.1, status, power | unused, found in code0
+|Apply Status to orbit section |type 11 |variant 3.5, status, power | unused, found in code0
+|Apply Status to self and allies in orbit |type 11 |variant 3.8, status, power | unused, found in code0
 |Apply Status to all allies |type 11 |variant 4, status, power |
+|Apply Status to self and allies |type 11 |variant 4.8, status, power | unused, found in code0
 |Apply Status to all enemies |type 11 |variant 5, status, power |
-|Apply Status to orbit |type 11 |variant 6, status, power |
-|Apply Status to random ally |type 11 |variant 7, status, power |
+|Apply Status to orbit |type 11 |variant 6, status, power | Only works with debuffs
+|Apply Status to random ally |type 11 |variant 7, status, power | variants 8 and 9 are also listed but do not have card text (???)
 |Salvo / Scatter |type 12 |power |Power 1-999 - Salvo, Power 1000+ - Scatter (does not count down once it is scatter)
 |Take X damage / Self-destruct |type 14 |power |Power 0-999998 - Take X damage, Power 999999+ - Self-destruct. Description only shows up to "Take 999 damage". Power 0-1000 - "Self damage!" popup, Power 1001+ - "Selfdestruct!" popup
 |Scrambled |type 16
