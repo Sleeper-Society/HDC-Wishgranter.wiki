@@ -40,8 +40,9 @@ Data.js holds all game data, including variables, assets, and properties, though
 
 Groups contain objects[] listing objects by name. Objects contain a name, type, variables[], effects[], and animations[]. Usually only objects and animations are important for mod additions.
 
-##Layouts Categories
-###objectsgroups
+## Layouts Categories
+
+### objectsgroups
 * group_hitflash
 * group_ghost_source
 * group_auto_remove
@@ -68,7 +69,7 @@ Groups contain objects[] listing objects by name. Objects contain a name, type, 
 * group_particles
 * group_stealth_affected
 * group_ui_magnetize
-##objects
+### objects
 * obj_card
 * obj_status_icon
 * txt_status_icon
