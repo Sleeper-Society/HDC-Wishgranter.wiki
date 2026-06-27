@@ -32,402 +32,129 @@ Simple json table defining fundamental stats and keywords. New entries here will
 |death_time_max|0.1 to 6|not really known, presumably how long death animation lasts, Megaships are all 6, plus some extras|
 
 ## data.js
-Declares `gdjs.projectData`, defining most game assets. In particular, handles sprites, animations, mounting points for ships, and data cloud position. Demonstrated with Field Frigate, or `unit_lt_field_cutter`.
+Very large and difficult to work with, I recommend the following tools: 
+- [Convert Javascript to JSON](https://www.convertsimple.com/convert-javascript-to-json/) (for use with the viewer below)
+- [JSON Tree Viewer](https://jsonlint.com/json-tree) Makes looking at file structure MUCH easier
 
-### Entry 1, initial import of all frames
+Data.js holds all game data, including variables, assets, and properties, though most of them are initialized properly in code0 and do not use their written values. Still necessary for defining animations. The important parts are resources, which contains file paths to every asset in game, and layouts, which contains game objects and groups.
 
-<details>
+Groups contain objects[] listing objects by name. Objects contain a name, type, variables[], effects[], and animations[]. Usually only objects and animations are important for mod additions.
 
-```javascript
-{"file":"unit_lt_field_cutter_0_0.png","kind":"image","metadata":"","name":"unit_lt_field_cutter_0_0.png","smoothed":false,"userAdded":true},
-{"file":"unit_lt_field_cutter_1_0.png","kind":"image","metadata":"","name":"unit_lt_field_cutter_1_0.png","smoothed":false,"userAdded":true},
-{"file":"unit_lt_field_cutter_2_0.png","kind":"image","metadata":"","name":"unit_lt_field_cutter_2_0.png","smoothed":false,"userAdded":true},
-{"file":"unit_lt_field_cutter_3_0.png","kind":"image","metadata":"","name":"unit_lt_field_cutter_3_0.png","smoothed":false,"userAdded":true},
-```
-</details>
-
-### Entry 2, reimport to internal file 
-
-places sprite in pixels/units/ (only for _0_0?)
-
-<details>
-
-```javascript
-{"file":"unit_lt_field_cutter_0_0.png","kind":"image","metadata":"","name":"pixels/units/unit_lt_field_cutter_0_0.png","smoothed":false,"userAdded":false},
-```
-</details>
-
-### Entry 3, define animation 
-
-*very long* despite being only 4 frames (0-3), shown in order 0123130232101203 with point definitions and collision shapes for each. 
-Be careful with the order of this one! Its position in the list determines its spot in the datacloud!
-
-<details>
-
-```javascript
-{"name":"pl_lt_field_cutter",
-"useMultipleDirections":false,
-"directions":[
-	{"looping":true,
-	"timeBetweenFrames":0.068,"
-	sprites":[
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_0_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_1_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_2_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_3_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_1_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_3_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_0_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_2_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_3_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_2_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_1_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_0_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_1_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_2_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_0_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		},
-		{"hasCustomCollisionMask":true,
-		"image":"unit_lt_field_cutter_3_0.png",
-		"points":[
-			{"name":"Mount1","x":108.0,"y":30.0},
-			{"name":"Mount2","x":108.0,"y":78.0},
-			{"name":"Comms","x":121.0,"y":54.0},
-			{"name":"HangarF","x":126.5,"y":53.5},
-			{"name":"HangarB","x":127.0,"y":54.0},
-			{"name":"AAMount1","x":86.0,"y":44.0},
-			{"name":"AAMount2","x":86.0,"y":64.5}
-		],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":74.0,"y":54.0},
-		"customCollisionMask":[[
-			{"x":29.0,"y":56.0},
-			{"x":68.0,"y":18.0},
-			{"x":122.0,"y":54.0},
-			{"x":62.0,"y":89.0}]]
-		}
-	]}
-]},
-```
-
-</details>
-
-### Entry 4, ui_unlock_icon list 
-likely some reference to field frigate's button on the main menu. referenced as LT Shield Auxiliary like it is there.
-
-doesn't define points or collision mask, "animation" of one nonlooping frame
-
-<details>
-
-```javascript
-{"name":"aux_lt_sh",
-"useMultipleDirections":false,
-"directions":[
-	{"looping":false,
-	"timeBetweenFrames":0.08,
-	"sprites":[
-		{"hasCustomCollisionMask":false,
-		"image":"pixels/units/unit_lt_field_cutter_0_0.png",
-		"points":[],
-		"originPoint":{"name":"origine","x":74.0,"y":54.0},
-		"centerPoint":{"automatic":true,"name":"centre","x":0.0,"y":0.0},
-		"customCollisionMask":[]}
-	]}
-]},
-```
-
-</details>
-
-### Entry 5, usedResources foldered
-referenced via pixels/units/, likely using internal file structure after import
-
-<details>
-
-```javascript
-{"name":"pixels/units/unit_lt_field_cutter_0_0.png"}
-```
-
-</details>
-
-### Entry 6, usedResources unfoldered
-seems to list every entry in the app folder, not using internal file structure
-
-<details>
-
-```javascript
-{"name":"unit_lt_field_cutter_0_0.png"},
-{"name":"unit_lt_field_cutter_1_0.png"},
-{"name":"unit_lt_field_cutter_2_0.png"},
-{"name":"unit_lt_field_cutter_3_0.png"},
-```
-
-</details>
+##Layouts Categories
+###objectsgroups
+* group_hitflash
+* group_ghost_source
+* group_auto_remove
+* group_parallax
+* group_card_attach
+* group_card_sprites
+* group_flare_source
+* group_card_cleanup
+* group_tooltip_ui
+* group_tooltip
+* group_cam_tracking
+* group_button
+* group_orbit_move
+* group_interactable
+* group_map_component
+* group_encounter_cleanup
+* group_damp_move
+* group_comms
+* group_glitch
+* group_card_anim
+* group_ability_anim
+* group_unit_anim
+* group_items
+* group_particles
+* group_stealth_affected
+* group_ui_magnetize
+##objects
+* obj_card
+* obj_status_icon
+* txt_status_icon
+* obj_card_attach
+* obj_card_por_back
+* obj_unit_attachment
+* ui_attack_tell
+* obj_asteroid_scenery
+* obj_system
+* obj_star_layer
+* obj_interactable
+* obj_orbit_move_helper
+* ui_orbit_line
+* ui_orbit_effect
+* ui_map_node
+* ui_map_icon
+* txt_float
+* vfx_flare_short
+* vfx_flare_continuous
+* vfx_flare_ghost
+* ui_camera_target
+* ui_mouse_cursor
+* ui_mouse_collider
+* ui_element_main
+* txt_ui
+* obj_attack_helper
+* obj_delayed_effect
+* obj_shot
+* vfx_pooled
+* ui_death_mark
+* ui_card_targeting
+* obj_shield
+* obj_mine
+* obj_tiled_background
+* vfx_pp_overlay
+* ui_box_tooltip
+* txt_tooltip
+* txt_pause_main
+* txt_pause_shadow
+* ui_cam_overlay
+* txt_tut
+* obj_debris_parallax
+* obj_helper_universal
+* vfx_screen_glitch
+* txt_card
+* obj_upgrade
+* txt_tooltip_bb
+* obj_location_anim
+* ui_title_icon
+* txt_ui_bb
+* obj_pickup
+* ui_comms_box
+* ui_comms_attach
+* txt_comms
+* ui_por
+* obj_squadron_helper
+* obj_small_craft_pl
+* obj_small_craft_hos
+* obj_bot_craft
+* obj_countermeasures
+* ui_unit_attach
+* obj_ab_lt
+* obj_ab_con
+* obj_ab_flo
+* obj_ab_et
+* obj_ab_universal
+* obj_ab_tu
+* obj_unit_hos
+* obj_unit_lt
+* obj_unit_tu
+* obj_unit_flo
+* obj_unit_con
+* obj_unit_et
+* obj_unit_universal
+* obj_fleet_upgrade
+* ui_unlock_icon
+* part_mis_trail
+* part_shot_impact
+* part_mis_smoke_glow
+* part_mis_smoke
+* obj_sim_background
+* mask_jump_checkers
+* txt_up
+* txt_data_cloud
+* ui_data_cloud_marker
+* obj_background_nebula
+* txt_credits
+* ui_shuffle_visualizer
+* ui_unit_orbit_target
